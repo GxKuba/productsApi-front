@@ -5,7 +5,7 @@ function Home() {
   const [items, setItems] = useState([]);
   const [newProductName, setNewProductName] = useState('');
   const [editingProduct, setEditingProduct] = useState(null);
-  const apiUrl = 'https://localhost:5001/api/products';
+    const apiUrl = 'https://products-api-dotnet-git-jakub-brzeski-dev.apps.rm2.thpm.p1.openshiftapps.com/api/products';
 
   const getProducts = () => {
     fetch(apiUrl)
